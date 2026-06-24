@@ -1,4 +1,4 @@
-import { transporter, EMAIL_FROM } from '../config/email';
+import { getTransporter, EMAIL_FROM } from '../config/email';
 import { primerRecordatorioTemplate, segundoRecordatorioTemplate } from './email-templates';
 
 export async function sendStatusNotification(
@@ -21,7 +21,7 @@ export async function sendStatusNotification(
     throw new Error(`Unknown status: ${currentStatus}`);
   }
 
-  await transporter.sendMail({
+  await getTransporter().sendMail({
     from: EMAIL_FROM,
     to: clientEmail,
     subject: content.subject,
