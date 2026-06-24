@@ -11,7 +11,7 @@ async function seed() {
   ]);
 
   const clients = await Client.insertMany([
-    { name: 'María García', email: 'maria@example.com' },
+    { name: 'Ferney Vanegas', email: 'ferneyvanegas@gmail.com' },
     { name: 'Carlos López', email: 'carlos@example.com' },
     { name: 'Ana Martínez', email: 'ana@example.com' },
   ]);

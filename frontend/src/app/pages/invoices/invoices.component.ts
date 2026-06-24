@@ -33,6 +33,9 @@ export class InvoicesComponent implements OnInit {
   @ViewChild(MatPaginator) paginator!: MatPaginator;
 
   ngOnInit(): void {
+    this.dataSource.filterPredicate = (data: Invoice, filter: string) =>
+      data.clientId.name.toLowerCase().includes(filter);
+
     this.invoiceService.getAllInvoices().subscribe({
       next: (data) => {
         this.dataSource.data = data;
