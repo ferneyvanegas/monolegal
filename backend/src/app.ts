@@ -1,5 +1,7 @@
 import express from 'express';
 import cors from 'cors';
+import './models/client';
+import './models/invoice';
 import invoiceRoutes from './routes/invoice.routes';
 import processRoutes from './routes/process.routes';
 
