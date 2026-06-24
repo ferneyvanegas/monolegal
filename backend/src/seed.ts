@@ -5,6 +5,11 @@ import { Invoice } from './models/invoice';
 async function seed() {
   await connectDatabase();
 
+  await Promise.all([
+    Client.deleteMany({}),
+    Invoice.deleteMany({}),
+  ]);
+
   const clients = await Client.insertMany([
     { name: 'María García', email: 'maria@example.com' },
     { name: 'Carlos López', email: 'carlos@example.com' },

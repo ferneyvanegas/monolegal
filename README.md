@@ -102,7 +102,7 @@ cp .env.example .env
 docker-compose up --build
 
 # 4. Poblar base de datos con datos de prueba
-docker-compose exec backend pnpm seed
+docker-compose exec backend node dist/seed.js
 
 # 5. Abrir en navegador
 # http://localhost
