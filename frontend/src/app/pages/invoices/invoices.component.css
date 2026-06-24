@@ -1,0 +1,45 @@
+.invoices-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.filter-field {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 16px;
+}
+
+.invoices-table {
+  width: 100%;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-primerrecordatorio {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.status-segundorecordatorio {
+  background-color: #fce4ec;
+  color: #c62828;
+}
+
+.status-desactivado {
+  background-color: #e0e0e0;
+  color: #424242;
+}
+
+.status-pagada {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
