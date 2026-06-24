@@ -37,3 +37,4 @@ export function createTransporter(): nodemailer.Transporter {
 }
 
 export const transporter = createTransporter();
+export { EMAIL_FROM };
