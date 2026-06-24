@@ -1,0 +1,47 @@
+<div class="dashboard-container">
+  <h1>Panel de Control</h1>
+
+  <div class="summary-cards">
+    <mat-card>
+      <mat-card-content>
+        <div class="card-content">
+          <span class="card-count">{{ getCount('primerrecordatorio') }}</span>
+          <span class="card-label">Primer Recordatorio</span>
+        </div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-content>
+        <div class="card-content">
+          <span class="card-count">{{ getCount('segundorecordatorio') }}</span>
+          <span class="card-label">Segundo Recordatorio</span>
+        </div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-content>
+        <div class="card-content">
+          <span class="card-count">{{ getCount('desactivado') }}</span>
+          <span class="card-label">Desactivadas</span>
+        </div>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card>
+      <mat-card-content>
+        <div class="card-content">
+          <span class="card-count">{{ getCount('pagada') }}</span>
+          <span class="card-label">Pagadas</span>
+        </div>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  <div class="actions">
+    <button mat-raised-button color="primary" (click)="triggerProcess()" [disabled]="loading">
+      {{ loading ? 'Ejecutando...' : 'Ejecutar Proceso' }}
+    </button>
+  </div>
+</div>
